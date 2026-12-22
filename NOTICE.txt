@@ -1,0 +1,17 @@
+Course Notes · 山外有波
+Copyright (c) 2026 KKmecho
+
+本项目中由 KKmecho 享有著作权的原创代码、笔记和插图适用 MIT + NO CLAUDE
+许可协议（MITNC-1.0）。完整条款见同目录下的 LICENSE，第 2 条规定了对
+Anthropic 及相关主体的授权限制。
+
+历年试题、课件、教材摘录、第三方配图、字体及软件依赖等材料的权利归各自
+权利人所有。本许可不对这些材料另行授权。
+
+MITNC-1.0 applies only to original code, notes and illustrations in this
+project for which KKmecho holds copyright. See LICENSE for the full terms,
+including the Anthropic exclusion in Section 2.
+
+Third-party materials, including exam questions, lecture slides, textbook
+excerpts, images, fonts and software dependencies, remain subject to their
+respective rights and licenses. No additional rights to them are granted.
